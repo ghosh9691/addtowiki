@@ -1,0 +1,7 @@
+{
+  "vault":        "~/wiki",
+  "model":        "qwen3:latest",
+  "ollama_host":  "http://localhost:11434",
+  "max_chars":    6000,
+  "topic_limit":  8
+}

@@ -1,0 +1,9 @@
+README.md
+add_to_wiki.py
+pyproject.toml
+add_to_wiki.egg-info/PKG-INFO
+add_to_wiki.egg-info/SOURCES.txt
+add_to_wiki.egg-info/dependency_links.txt
+add_to_wiki.egg-info/entry_points.txt
+add_to_wiki.egg-info/requires.txt
+add_to_wiki.egg-info/top_level.txt
